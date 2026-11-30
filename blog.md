@@ -14,4 +14,4 @@ layout: default
 
 ---
 
-- [トップページへ戻る](README.md)
+- [back to top](README.md)
